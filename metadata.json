@@ -1,0 +1,6 @@
+{
+  "name": "NodalLab — Circuit Solver",
+  "description": "Interactive node-voltage circuit analysis workbench comparing Gauss-Seidel iterative solving with Gauss-Jordan direct elimination, KCL verification, and power balance interpretation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
